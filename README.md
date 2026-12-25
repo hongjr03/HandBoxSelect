@@ -5,6 +5,8 @@
 Desktop-style **marquee box selection** for hand cards in **Balatro**.  
 Lightweight, standalone **Lovely** mod (zero Steamodded dependency), with optional **Steamodded 1.0+** in-game config menu support.
 
+![Hand Box Select Demo](assets/demo.gif)
+
 ---
 
 ## Why Box Select Instead of Swipe?

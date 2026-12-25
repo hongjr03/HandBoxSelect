@@ -5,6 +5,8 @@
 让你像在桌面框选文件一样丝滑地批量选择《小丑牌》（Balatro）手牌！  
 本模组支持 **纯 Lovely 独立运行**（零 Steamodded 依赖），同时兼容 **Steamodded 1.0+**（安装 Steamodded 后可在 `Mods` 菜单直接切换各项开关，界面自动跟随游戏语言显示中/英文）。
 
+![Hand Box Select 演示](assets/demo.gif)
+
 ---
 
 ## 和「划选（Swipe）」有什么区别？
