@@ -1,0 +1,42 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+[[patches]]
+[patches.module]
+source = "config.lua"
+before = "main.lua"
+name = "hand_box_select_config"
+
+[[patches]]
+[patches.module]
+source = "box_select.lua"
+before = "main.lua"
+name = "hand_box_select"
+
+[[patches]]
+[patches.pattern]
+target = "main.lua"
+pattern = "love.mouse.setVisible(false)"
+position = "after"
+payload = '''
+local ok, hbs = pcall(require, "hand_box_select")
+if ok and hbs and hbs.install_hooks then
+    hbs.install_hooks()
+end
+'''
+match_indent = true
+times = 1
+
+[[patches]]
+[patches.pattern]
+target = "game.lua"
+pattern = '''    love.graphics.push()
+        self.CURSOR:translate_container()'''
+position = "before"
+payload = '''
+if _G.HAND_BOX_SELECT then _G.HAND_BOX_SELECT.draw() end
+'''
+match_indent = true
+times = 1

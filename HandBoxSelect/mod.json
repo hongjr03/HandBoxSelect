@@ -1,0 +1,14 @@
+{
+  "id": "HandBoxSelect",
+  "name": "Hand Box Select",
+  "display_name": "Hand Box Select",
+  "author": ["hongjr03"],
+  "version": "1.0.0",
+  "description": "Desktop-style marquee box selection for hand cards. Drag on empty space, right-drag anywhere (quick right-click still clears), or Shift+Left-drag on cards. Live preview, smart add/deselect, and counter badge.",
+  "main_file": "main.lua",
+  "config_file": "config.lua",
+  "priority": 0,
+  "badge_colour": "3AA6FF",
+  "badge_text_colour": "FFFFFF",
+  "dependencies": []
+}

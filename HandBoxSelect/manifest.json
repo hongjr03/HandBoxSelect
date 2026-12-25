@@ -1,0 +1,9 @@
+{
+  "name": "HandBoxSelect",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/hongjr03/HandBoxSelect",
+  "description": "Desktop-style marquee box selection for hand cards in Balatro. Live preview, smart add/deselect, right-drag anywhere, zero Steamodded dependency.",
+  "dependencies": [
+    "Thunderstore-lovely-0.9.0"
+  ]
+}
